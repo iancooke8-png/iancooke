@@ -1,11 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Ian Cooke</title>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ian Cooke — personal site.">
+  <title>Ian Cooke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,540&family=Inter:wght@400;500&display=swap">
+  <style>
+    :root {
+      --ground: #FAF9F6;
+      --ink: #1C1B18;
+      --muted: #6E6A61;
+      --line: #E4E1D9;
+      --accent: #2F5D50;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ground: #14130F;
+        --ink: #ECEAE4;
+        --muted: #97938A;
+        --line: #2A2822;
+        --accent: #7FBCA9;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: var(--ground);
+      color: var(--ink);
+      font-family: "Inter", system-ui, sans-serif;
+      line-height: 1.6;
+      padding: 2rem;
+    }
+    main { max-width: 34rem; }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 540;
+      font-size: clamp(2.6rem, 8vw, 4rem);
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      margin: 0 0 1rem;
+    }
+    h1::after {
+      content: "";
+      display: block;
+      width: 3.5rem;
+      height: 3px;
+      background: var(--accent);
+      margin-top: 1.25rem;
+    }
+    p { color: var(--muted); margin: 0 0 2rem; }
+    nav { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      padding: 0.5rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      transition: border-color 140ms ease, color 140ms ease;
+    }
+    nav a:hover, nav a:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
+  </style>
 </head>
-<body style="font-family: Arial; text-align:center; margin-top:100px;">
-  <h1>Ian Cooke</h1>
-  <p>Personal site coming soon.</p>
+<body>
+  <main>
+    <h1>Ian Cooke</h1>
+    <p>Building things for wealth management and the web. A proper site is on its way — in the meantime, you can find me here:</p>
+    <nav aria-label="Contact">
+      <a href="mailto:iancooke8@gmail.com">Email</a>
+      <a href="https://github.com/iancooke8-png">GitHub</a>
+    </nav>
+  </main>
 </body>
 </html>
